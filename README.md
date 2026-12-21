@@ -2,6 +2,8 @@
 
 PDF · 그림 · 스캔 · 사진을 **한글(HWPX · HWP) · 워드(DOCX) · 엑셀(XLSX) · 파워포인트(PPTX) · 글자 찾기 PDF** 로 바꾸는 Windows 프로그램입니다. MyPcTools 시리즈 2호.
 
+📖 **설명서 (Manual)** : <https://agizwon.github.io/DaBaKkwo-Rele/>
+
 ## 버전 목록 (Versions)
 
 버전을 누르면 그 판의 **내려받기 표**와 바뀐 점이 나옵니다. · Click a version to open its **download table** and changelog.
@@ -22,7 +24,7 @@ PDF · 그림 · 스캔 · 사진을 **한글(HWPX · HWP) · 워드(DOCX) · �
   - 그림 속 글자를 PaddleOCR 한국어 모델로 읽습니다(프로그램에 들어 있음 — 인터넷을 쓰지 않음). 글자 인식은 틀릴 수 있으니 **보정 화면**에서 확인하고 고치세요.
   - 변환할 때 나란히 보기 — 왼쪽에 원본, 오른쪽에 새로 만든 문서를 놓고 견줍니다.
   - HWP(옛 형식) 저장 · 한글로 미리 보기는 PC 에 한글 프로그램이 있어야 합니다. 나란히 보기의 오른쪽 그림은 그 형식의 프로그램(한글 · 워드 · 파워포인트 · 엑셀)이 있어야 그려집니다. 파일 만들기는 그 프로그램이 없어도 됩니다.
-- 설명서 : 프로그램의 [도움말] 또는 F1 — 풀어 둔 폴더의 `help\index.html` 과 같습니다(화면 그림 포함).
+- 설명서 : 프로그램의 [도움말] 또는 F1 — 풀어 둔 폴더의 `help\index.html` 과 같습니다(화면 그림 포함). **웹에서 바로 보기 : <https://agizwon.github.io/DaBaKkwo-Rele/>**
 - 인터넷 : 이 프로그램은 인터넷에 연결하지 않습니다.
 - 버그 신고 · 개선 요청 : GitHub 계정이 있으면 이 저장소의 [Issues](../../issues/new/choose) 에 적어 주세요. 개인 정보나 회사 자료가 든 파일 · 화면은 올리지 마세요 — 누구나 볼 수 있습니다.
 - 버전 : `주.부.수` (예: 0.1.1)
@@ -38,7 +40,7 @@ DaBaKkwo ("change everything" in Korean) converts PDF, images, scans and photos 
 - File : portable ZIP (`DaBaKkwo_v…_win64.zip`) — unzip anywhere and run `DaBaKkwo.exe`, no install. If it does not start, run `vc_redist.x64.exe` in the same folder once.
 - If the download is blocked : no sign-in is needed. The program is not code-signed yet, so when the browser warns, choose **Keep → Keep anyway** (Edge) or **Keep** (Chrome) in the downloads list, and **More info → Run anyway** when "Windows protected your PC" appears.
 - What it does : converts text PDFs, scanned PDFs, image files (PNG · JPG · BMP · TIFF) and photos into Hangul documents, Word, Excel (one sheet per table, cell by cell), PowerPoint (one slide per page) or searchable PDF. Text in images is read with the built-in PaddleOCR Korean model (no internet). Recognition can be wrong — check and fix it in the Fix screen. Saving as HWP needs the Hangul program on the PC.
-- Manual : Help or F1 inside the program (`help\index.html` in the unzipped folder, Korean with English terms and screenshots).
+- Manual : Help or F1 inside the program (`help\index.html` in the unzipped folder, Korean with English terms and screenshots). **Read it on the web : <https://agizwon.github.io/DaBaKkwo-Rele/>**
 - Internet : the program does not connect to the internet.
 - Bug reports and requests : with a GitHub account, write in this repository's [Issues](../../issues/new/choose). Please do not post personal or company information — this page is public.
 - Version : `major.minor.patch` (for example 0.1.1)
