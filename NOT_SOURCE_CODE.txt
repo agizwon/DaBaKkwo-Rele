@@ -1,0 +1,33 @@
+이 묶음은 다 바꿔(DaBaKkwo) 의 소스코드가 아닙니다
+=================================================
+
+GitHub 는 배포본마다 "Source code (zip)", "Source code (tar.gz)" 라는 묶음을 자동으로 붙입니다.
+이 묶음에는 이 내려받기 저장소(DaBaKkwo-Rele)의 안내 글과 요청 양식만 들어 있습니다.
+다 바꿔 프로그램의 소스코드는 들어 있지 않습니다.
+
+프로그램을 받으려면
+  https://github.com/agizwon/DaBaKkwo-Rele/releases
+  에서 최신판의 DaBaKkwo_v…_win64.zip 을 받아 풀고 DaBaKkwo.exe 를 실행하세요(설치 없음).
+
+  DaBaKkwo_v…_win64.zip           포터블판 - 풀어서 사용(설치 없음)
+  DaBaKkwo_v…_win64.zip.sha256    내려받은 파일 확인용 SHA-256
+
+이 묶음에 든 파일
+  README.md                  내려받기 저장소 첫 화면의 안내 글
+  NOT_SOURCE_CODE.txt        이 파일
+  .github/ISSUE_TEMPLATE/    버그 신고·개선 요청 양식
+
+
+This archive is NOT the DaBaKkwo source code
+============================================
+
+GitHub automatically attaches "Source code (zip)" and "Source code (tar.gz)" to every release.
+They contain only the notes and request forms of this download repository (DaBaKkwo-Rele).
+The source code of the DaBaKkwo program is not included.
+
+To get the program, open
+  https://github.com/agizwon/DaBaKkwo-Rele/releases
+  download DaBaKkwo_v…_win64.zip from the latest release, unzip it and run DaBaKkwo.exe (no install).
+
+  DaBaKkwo_v…_win64.zip           portable version - unzip and run, no install
+  DaBaKkwo_v…_win64.zip.sha256    SHA-256 to check the download

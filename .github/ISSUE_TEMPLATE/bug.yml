@@ -1,0 +1,39 @@
+name: 버그 신고 (Bug report)
+description: 잘못 동작하는 것을 알려 주세요 (Something does not work as it should)
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 다 바꿔 버전 (Version)
+      description: 창 제목의 "Ver 0.1.1" (shown in the window title)
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 어디에서 (Where)
+      options:
+        - 창 프로그램 (DaBaKkwo.exe)
+        - 명령줄 도구 (dabakkwo-cli.exe)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 무슨 일이 있었나요 (What happened)
+      description: 무엇을 했고, 무엇이 나왔고, 무엇을 기대했는지 적어 주세요. 화면 캡처를 끌어다 놓으면 붙습니다 (What you did, what you saw, what you expected. Drag a screenshot here to attach it)
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: 입력 · 바꿀 형식 (Input · output format)
+      description: 예 — 스캔 PDF → 한글(HWPX), 사진 JPG → 엑셀(XLSX) (For example, scanned PDF → HWPX)
+  - type: markdown
+    attributes:
+      value: |
+        개인 정보나 회사 자료가 든 파일·화면은 올리지 마세요. 이 저장소는 누구나 볼 수 있습니다.
+        Please do not attach files or screenshots with personal or company information. This repository is public.
